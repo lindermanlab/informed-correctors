@@ -12,10 +12,10 @@ This repo is currently still work in progress and will be reorganized soon.
 ## Citing this work
 
 <pre>
-@inproceedings{zhao2024informed,
+@article{zhao2024informed,
   title={Informed correctors for discrete diffusion models},
   author={Zhao, Yixiu and Shi, Jiaxin and Chen, Feng and Druckmann, Shaul and Mackey, Lester and Linderman, Scott},
-  booktitle={Advances in Neural Information Processing Systems},
+  journal={arXiv preprint arXiv:2407.21243},
   year={2025}
 }
 </pre>
